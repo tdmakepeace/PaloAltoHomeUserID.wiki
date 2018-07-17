@@ -12,19 +12,12 @@ see [Crontab](/tdmakepeace/PaloAltoHomeUserID/wiki/Enable-Crontab)
 
 However to set the environment up first, you need to run the "setup" to set the variables and then the "dbsetup" to create the table.
 
-python dhcpuser.py setup
+## python dhcpuser.py setup
 - the firewall admin details are not stored, they are just used to create the API key.
 - all the questions are self explainatory as you go throught the process.
 - if you have multiple DHCP interfaces, you can lock it down to one interface or set it to all.
 
-python dhcpuser.py dbsetup
+## python dhcpuser.py dbsetup
 -creates the table to be used for storing the IP records in.
+Expects the database to exist, and is the name you provided it during the setup.
 
-to be able to run the script in sections to validate its process. you can call the following options.
-
-python dhcpuser.py dhcp
-- collect the DHCP data and import it into the DB.
-python dhcpuser.py xml
-- Create the userID.xml file to be pushed to the firewall to update the records.
-python dhcpuser.py update
-- to push the XML file to the firewall.

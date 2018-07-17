@@ -8,7 +8,7 @@ Also as you might have a number of devices that use Static IP-Addresses, the Web
 
 Ideally you would set the dhcpuser script to update the firewall every 5 minutes, but that choice is up to you.
 
-see crontab
+see [Crontab](/tdmakepeace/PaloAltoHomeUserID/wiki/Crontab)
 
 However to set the environment up first, you need to run the "setup" to set the variables and then the "dbsetup" to create the table.
 

@@ -10,7 +10,7 @@ sudo mysql
 CREATE DATABASE IF NOT EXISTS PaloAltoHomeUserID /*!40100 DEFAULT CHARACTER SET latin1 */; <br>
 USE PaloAltoHomeUserID; <br>
 CREATE USER 'PANuser'@'%' IDENTIFIED BY 'password';<br>
-GRANT create, insert, delete, update, select on PaloAltoHomeUserID.* to 'PANuser'@'%' ;<br>
+GRANT create, insert, delete, update, select on PaloAltoHomeUserID.\* to 'PANuser'@'%' ;<br>
 FLUSH privileges;<br>
 exit<br>
 

@@ -21,3 +21,4 @@ However to set the environment up first, you need to run the "setup" to set the 
 -creates the table to be used for storing the IP records in.
 Expects the database to exist, and is the name you provided it during the setup.
 
+[Testing options](/tdmakepeace/PaloAltoHomeUserID/wiki/Other-dhcpuser.py-options)

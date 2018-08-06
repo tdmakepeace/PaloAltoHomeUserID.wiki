@@ -18,14 +18,6 @@ sudo apt-get -y install python-dev python-setuptools python-pip python-smbus lib
 sudo apt-get -y install python3.6
 ```
 
-# NEED TO FIX THE FOLLOWING
-pip3 install cryptography <br>
-pip3 install flask <br>
-pip3 install pymysql <br>
-pip3 install flask-mysqldb <br>
-pip3 install flask-wtf <br>
-
-
 #### NOTE: The following is done in the home directory of the user that is going to run/manage PaloAltoHomeUserID.  All instructions after this step (tuning, configuration, troubleshooting) will refer to that directory with an assumption that YOU know where it is.  
 ### 1. Clone repo
 ```git clone https://www.github.com/tdmakepeace/PaloAltoHomeUserID.git```

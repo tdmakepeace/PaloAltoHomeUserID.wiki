@@ -22,7 +22,7 @@ NOTE: PaloAltoHomeUserID requires the installation of a separate MySQL database.
 
 ## &nbsp;&nbsp;Community
 - [Support Policy](https://github.com/tdmakepeace/PaloAltoHomeUserID/wiki/Support-Policy)
-- [Contributing to PaloAltoHomeUserID](https://github.com/tdmakepeacePaloAltoHomeUserID/wiki/Contributing)
+- [Contributing to PaloAltoHomeUserID](https://github.com/tdmakepeace/PaloAltoHomeUserID/wiki/Contributing)
 <br/>
 
 

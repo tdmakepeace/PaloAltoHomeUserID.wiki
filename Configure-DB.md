@@ -6,16 +6,16 @@ sudo vi /etc/mysql/my.cnf
 ### Add the following section to the bottom of the file.
 ```bash
 [mysqld]
-bind-address = \<host ip\>
+bind-address = <host ip>   # 0.0.0.0 will bind to all interfaces
 ```
 ## Restart the service, and check port and ip.
 ```bash
-netstat -an |grep 3306   <---  _shows loopback_ 
+netstat -an |grep 3306   #  _shows loopback_ 
 
 sudo service mysql stop
 sudo service mysql start
 
-netstat -an |grep 3306  <--- _shows real IP_
+netstat -an |grep 3306  # _shows real IP_
 ```
 
 ## Run the client
@@ -27,7 +27,7 @@ sudo mysql
 CREATE DATABASE IF NOT EXISTS PaloAltoHomeUserID /*!40100 DEFAULT CHARACTER SET latin1 */; 
 USE PaloAltoHomeUserID; 
 CREATE USER 'PANuser'@'%' IDENTIFIED BY 'password';
-GRANT create, insert, delete, update, select on PaloAltoHomeUserID.\* to 'PANuser'@'%' ;
+GRANT create, insert, delete, update, select on PaloAltoHomeUserID.* to 'PANuser'@'%' ;
 FLUSH privileges;
 exit
 ```

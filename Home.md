@@ -1,23 +1,27 @@
-# PaloAltoHomeUserID
+PaloAltoHomeUserID is a web portal application used to manage UserID data for a home FW or SOHO deployment.<br>
 
-The following is the user guide for the tool
---------------------------------------------
-I have written the tool to be able to manage the UserID data for a home FW or SOHO deployment.<br>
- <br>
-There are a number of dependency for getting the tool to work. <br>
-<br>
-Firstly the tool will require access to a MySQL database.<br>
-It has been written for Python3+ and requires the following modules. <br>
-pip install flask <br>
-pip install pymysql <br>
-pip install flask-mysqldb <br>
-pip install flask-wtf <br>
-<br>
-
-See the wiki for more details.
+To do this, it automatically collects DHCP data from the Palo Alto NGFW and then populates the user-id object in the NGFW configuration dynamically. 
+It also supports the following capabilites:
+- Add static-IP address assignments
+- Assign devices to group memberships.
+- MAC address vendor ID retrieval 
 
 
-Once the dependency are installed, you can clone the git repo, and run the two main scripts.
+NOTE: PaloAltoHomeUserID requires the installation of a separate MySQL database.  This is covered in the Installation section below.
 
-	[dhcpuser.py](/tdmakepeace/PaloAltoHomeUserID/wiki/Setup-dhcpuser.py)
-	[WebGui.py](/tdmakepeace/PaloAltoHomeUserID/wiki/Setup-WebGui.py)
+## &nbsp;&nbsp;Installation, configuration and execution
+- Installation:
+	- [MySQL DB](https://github.com/tdmakepeace/PaloAltoHomeUserID/wiki/Need-Mysqld)
+	- [Installing PaloAltoHomeUserID](https://github.com/tdmakepeace/PaloAltoHomeUserID/wiki/Installation)
+
+## &nbsp;&nbsp;Administration
+- [Doing things to the DB](https://github.com/tdmakepeace/PaloAltoHomeUserID/wiki/Home)
+
+
+## &nbsp;&nbsp;Community
+- [Support Policy](https://github.com/PaloAltoNetworks/safe-networking/wiki/Support-Policy)
+- [Contributing to SafeNetworking](https://github.com/PaloAltoNetworks/safe-networking/wiki/Contributing-to-SafeNetworking)
+<br/>
+
+
+

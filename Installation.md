@@ -11,3 +11,8 @@ pip3 install flask <br>
 pip3 install pymysql <br>
 pip3 install flask-mysqldb <br>
 pip3 install flask-wtf <br>
+
+Once the dependency are installed, you can clone the git repo, and run the two main scripts.
+
+	[dhcpuser.py](/tdmakepeace/PaloAltoHomeUserID/wiki/Setup-dhcpuser.py)
+	[WebGui.py](/tdmakepeace/PaloAltoHomeUserID/wiki/Setup-WebGui.py)

@@ -4,18 +4,18 @@ sudo vi /etc/mysql/my.cnf
 ```
 
 ### Add the following section to the bottom of the file.
-```json
-[mysqld]<br>
+```bash
+[mysqld]
 bind-address = \<host ip\>
 ```
 ## Restart the service, and check port and ip.
 ```bash
-netstat -an |grep 3306   -  _shows loopback_ 
+netstat -an |grep 3306   <---  _shows loopback_ 
 
 sudo service mysql stop
 sudo service mysql start
 
-netstat -an |grep 3306   -  _shows real IP_<br>
+netstat -an |grep 3306  <--- _shows real IP_
 ```
 
 ## Run the client

@@ -10,9 +10,10 @@ It also supports the following capabilites:
 NOTE: PaloAltoHomeUserID requires the installation of a separate MySQL database.  This is covered in the Installation section below.
 
 ## &nbsp;&nbsp;Installation, configuration and execution
-- Installation:
+- MySQL DB:
 	- [Install DB](https://github.com/tdmakepeace/PaloAltoHomeUserID/wiki/Need-Mysqld)
     - [Configure DB](https://github.com/tdmakepeace/PaloAltoHomeUserID/wiki/Configure-DB)
+- PaloAltoHomeUserID:
 	- [Installing PaloAltoHomeUserID](https://github.com/tdmakepeace/PaloAltoHomeUserID/wiki/Installation)
 
 ## &nbsp;&nbsp;Administration

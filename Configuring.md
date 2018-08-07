@@ -13,7 +13,7 @@ Secondly, run "dbsetup" to create the table.
 ```
 python ./dhcpuser.py dbsetup
 ```
--creates the table to be used for storing the IP records in.  Expects the database to exist, and is the name you provided it during the setup.
+- creates the table to be used for storing the IP records in.  Expects the database to exist, and is the name you provided it during the setup.
 
 
 Now you are able to [RUN](/tdmakepeace/PaloAltoHomeUserID/wiki/Running PaloAltoHomeUserID

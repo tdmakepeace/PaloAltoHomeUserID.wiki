@@ -34,8 +34,6 @@ sudo apt-get -y install python3.6
 ### 5. Download required libraries
 ```pip install -r requirements.txt```
 <br/><br/>
-### 6. Deactivate the virutalenv (we will return to it later)
-```deactivate```
-<br/><br/>
+
 
 ### Next, you will need to [configure PaloAltoHomeUserID](https://github.com/tdmakepeace/PaloAltoHomeUserID/wiki/Configuring)

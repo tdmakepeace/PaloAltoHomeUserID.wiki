@@ -1,4 +1,11 @@
-Once the dependency are installed, you can clone the git repo, and run the two main scripts.
+### Once you have python 3, the repo and the virtualenv installed, execute the following:
 
-	[dhcpuser.py](/tdmakepeace/PaloAltoHomeUserID/wiki/Setup-dhcpuser.py)
-	[WebGui.py](/tdmakepeace/PaloAltoHomeUserID/wiki/Setup-WebGui.py)
+##### To start run the dhcp collector - [dhcpuser.py](/tdmakepeace/PaloAltoHomeUserID/wiki/Setup-dhcpuser.py):
+```
+python ./dhcpuser.py
+```
+
+##### To start the web UI - [WebGui.py](/tdmakepeace/PaloAltoHomeUserID/wiki/Setup-WebGui.py):
+```
+python ./WebGui.py
+```
